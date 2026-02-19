@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/Mr.Cherry/OneDrive/Documents/NetBeansProjects/RetailDiscountSystem/src/lk/thusya/retail/app/main.java</file>
+            <file>file:/C:/Users/Mr.Cherry/OneDrive/Documents/NetBeansProjects/RetailDiscountSystem/src/lk/thusya/retail/singleton/DatabaseConnection.java</file>
+            <file>file:/C:/Users/Mr.Cherry/OneDrive/Documents/NetBeansProjects/RetailDiscountSystem/src/lk/thusya/retail/factory/DiscountStrategy.java</file>
+            <file>file:/C:/Users/Mr.Cherry/OneDrive/Documents/NetBeansProjects/RetailDiscountSystem/src/lk/thusya/retail/factory/RegularCustomerDiscount.java</file>
+            <file>file:/C:/Users/Mr.Cherry/OneDrive/Documents/NetBeansProjects/RetailDiscountSystem/src/lk/thusya/retail/factory/PremiumCustomerDiscount.java</file>
+            <file>file:/C:/Users/Mr.Cherry/OneDrive/Documents/NetBeansProjects/RetailDiscountSystem/src/lk/thusya/retail/factory/GoldCustomerDiscount.java</file>
+            <file>file:/C:/Users/Mr.Cherry/OneDrive/Documents/NetBeansProjects/RetailDiscountSystem/src/lk/thusya/retail/factory/DiscountFactory.java</file>
+            <file>file:/C:/Users/Mr.Cherry/OneDrive/Documents/NetBeansProjects/RetailDiscountSystem/src/lk/thusya/retail/observer/Observer.java</file>
+            <file>file:/C:/Users/Mr.Cherry/OneDrive/Documents/NetBeansProjects/RetailDiscountSystem/src/lk/thusya/retail/observer/Subject.java</file>
+            <file>file:/C:/Users/Mr.Cherry/OneDrive/Documents/NetBeansProjects/RetailDiscountSystem/src/lk/thusya/retail/observer/Customer.java</file>
+            <file>file:/C:/Users/Mr.Cherry/OneDrive/Documents/NetBeansProjects/RetailDiscountSystem/src/lk/thusya/retail/observer/PromotionService.java</file>
+        </group>
+    </open-files>
+</project-private>
